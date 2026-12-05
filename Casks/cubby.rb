@@ -1,6 +1,6 @@
 cask "cubby" do
-  version "0.11.3"
-  sha256 "d5394e1a9f2adbc844e4194d9f2fef63ff5d3d8350391506a7e192da5cf0b8c5"
+  version "0.11.4"
+  sha256 "2744398809a449ea3809d8b2206f6a5451aed74d8fb920d325549226fecef6d7"
 
   url "https://github.com/grahamotte/Cubby/releases/download/v#{version}/Cubby-macos-#{version}.zip"
   name "Cubby"
