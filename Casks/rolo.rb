@@ -1,6 +1,6 @@
 cask "rolo" do
-  version "0.1.0"
-  sha256 "08f02c238c173dbed278093d6bcba9acbe9b131b8a11b3de62002b283a37e1e2"
+  version "0.2.0"
+  sha256 "46dbf6a2edc664a1112981957d35324d3d5ac21e7c10f0b373864831dd9abb1e"
 
   url "https://github.com/grahamotte/Rolo/releases/download/v#{version}/Rolo-macos-#{version}.zip"
   name "Rolo"
