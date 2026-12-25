@@ -1,6 +1,6 @@
 cask "freya-player" do
-  version "1.25.0"
-  sha256 "478eb6663425fa52dfec5ed7403955b20cd39aba293226887f968fd4e84a6385"
+  version "1.26.0"
+  sha256 "2df7fc67122f782ccce246fff7a87ee1b1ffd8350089e415e5d8de30144f9ec1"
 
   url "https://github.com/grahamotte/FreyaPlayer/releases/download/v#{version}/Freya-Player-macos-#{version}.zip"
   name "Freya Player"
